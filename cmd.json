@@ -1,0 +1,1 @@
+{"id": "boot-1", "cmd": "echo relay-alive; hostname; df -h /workspace | tail -1; ls /workspace; ls /opt/ComfyUI 2>/dev/null | head -3; nvidia-smi -L 2>/dev/null; rocm-smi --showproductname 2>/dev/null | head -4", "timeout": 180}
