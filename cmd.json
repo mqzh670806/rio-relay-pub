@@ -1,1 +1,1 @@
-{"id": "mon-2", "cmd": "grep -E '^(DL|OK|SKIP|MODELS DONE|=== sync_all end|seedvr2-node-ok|rife-node-ok)' /opt/sync.log | tail -12; echo ---; date", "timeout": 300}
+{"id": "mon-3", "cmd": "grep -E '^(DL|OK|SKIP|MODELS DONE|=== sync_all end|seedvr2-node-ok|rife-node-ok)' /opt/sync.log | tail -12; echo ---; date", "timeout": 300}
