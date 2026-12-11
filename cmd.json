@@ -1,1 +1,1 @@
-{"id": "mon-7", "cmd": "grep -E '^(DL|OK|SKIP|MODELS DONE|=== sync_all end|seedvr2-node-ok|rife-node-ok)' /opt/sync.log | tail -14; tail -3 /opt/sync.log", "timeout": 120}
+{"id": "fix-1", "cmd": "\nls /opt/ComfyUI/custom_nodes/\necho ---\nls -la /opt/ComfyUI/models/SEEDVR2/ /opt/ComfyUI/models/frame_interpolation/ 2>&1\necho ---\nsha256sum /opt/ComfyUI/models/SEEDVR2/ema_vae_fp16.safetensors | cut -c1-16\nstat -c %s /opt/ComfyUI/models/SEEDVR2/seedvr2_ema_3b_fp16.safetensors\n", "timeout": 300}
